@@ -3,7 +3,8 @@
 Last updated 4 November 2026
 
 This policy covers the Ossia app for Android and iOS. The same text is in the
-app, under Settings → Privacy policy.
+app, under Settings → Privacy policy, and on the Ossia website at
+https://ossiaboneid.com/privacy/.
 
 ## In short
 
@@ -42,7 +43,6 @@ anyone, children included.
 
 ## Changes and questions
 
-If this policy changes, the new version will be in the app and here. Questions
-are welcome as an issue on this repository,
-https://github.com/BigDonalds/Ossia-AI-Bone-Analyzer/issues, or by email to
-danesh.amir2001@gmail.com.
+If this policy changes, the new version will be in the app, on the website and
+here. Questions are welcome by email to contact@ossiaboneid.com, or as an issue
+on this repository, https://github.com/BigDonalds/Ossia-AI-Bone-Analyzer/issues.
