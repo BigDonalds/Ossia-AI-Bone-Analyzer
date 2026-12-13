@@ -111,6 +111,21 @@ permission of its author, Jim Russell. Thank you.
 
 ## License
 
-The code is released under the [MIT License](LICENSE). The fonts in
-`app/assets/fonts/` keep their own licence, the SIL Open Font License
-(`app/assets/fonts/OFL.txt`).
+- **Code**: everything in this repository except the model and the fonts
+  below is free software under the
+  [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0-only),
+  copyright (C) 2026 Amir Hossein Danesh. You may use, study, change and
+  share it. If you share a copy, changed or not, it must stay under this
+  licence and come with its source code. If you run a changed version as a
+  network service, you must offer its source code to the people who use it.
+- **Model**: the trained model (`app/assets/model/ossia.onnx`) is under
+  CC BY-NC 4.0: free for non-commercial use, with credit. See
+  [MODEL_LICENSE.md](MODEL_LICENSE.md).
+- **Name and logo**: as sections 7(c) and 7(e) of the AGPL allow, these
+  licences give no right to use the name "Ossia", its logo and app icon, or
+  its bone mascot as a name or brand. If you share a changed version, give
+  it a different name and icon.
+- **Contributions**: by sending a change, you agree to share it under these
+  terms and let it ship in the Ossia app on the App Store and Google Play.
+- **Fonts**: the fonts in `app/assets/fonts/` keep their own licence, the
+  SIL Open Font License (`app/assets/fonts/OFL.txt`).
