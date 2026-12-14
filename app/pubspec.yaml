@@ -22,7 +22,7 @@ dependencies:
   path_provider: ^2.1.6
   provider: ^6.1.5+1
   camera: ^0.12.1
-  flutter_onnxruntime: ^1.8.5
+  flutter_onnxruntime: ^1.10.0
   image: ^4.10.1
   url_launcher: ^6.3.3
   share_plus: ^13.3.1
