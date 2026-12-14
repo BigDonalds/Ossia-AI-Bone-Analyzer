@@ -55,7 +55,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 ///
 /// The app's real fonts are loaded, so German and Arabic measure as they will
 /// on a phone. Store links are behind kStoreLinksLive, so run this with and
-/// without `--dart-define=STORE_LINKS=true` to cover both.
+/// without `--dart-define=STORE_LINKS=false` to cover both.
 ///
 /// `--dart-define=SWEEP_SHOTS=<folder>` also saves a picture of every step,
 /// with a list of the text below the phone's size and of words wrapped mid-word.
@@ -151,6 +151,25 @@ final Map<String, _Screen> _screens = <String, _Screen>{
   'Scan, three saved': (_Sweep s) async {
     await s.open(records: _several());
     await s.look('three');
+  },
+  // The longest generated card titles: "Non-human mammal · Thoracic Vertebrae"
+  // and the like need four lines on a phone card at 102% to 135%.
+  'Scan, unlabelled mammal bones': (_Sweep s) async {
+    await s.open(records: <AnalysisRecord>[
+      for (final String b in <String>['cervical_vertebrae', 'thoracic_vertebrae', 'lumbar_vertebrae', 'typical_rib'])
+        _record(b, AnalysisResult(
+          detection: const Detection(present: true, confidence: 0.91),
+          species: const Scored(label: 'non_human', confidence: 0.62),
+          boneTypes: <Scored>[Scored(label: b, confidence: 0.44)],
+          part: const Scored(label: 'complete', confidence: 0.55),
+          completeness: const Scored(label: 'complete', confidence: 0.61),
+          damage: const DamageProfile(fracture: 0.1, cutMarks: 0.1, burnSigns: 0.1),
+          animalSpecies: const Scored(label: 'mammal', confidence: 0.58),
+          biological: const BiologicalProfile(
+              ageGroup: 'unknown', ageConfidence: 0, sex: 'unknown', sexConfidence: 0, applicable: false),
+        )),
+    ]);
+    await s.look('mammals');
   },
   'Scan, Online': (_Sweep s) async {
     await s.open(server: true, client: _healthy());
@@ -293,17 +312,17 @@ final Map<String, _Screen> _screens = <String, _Screen>{
     await s.report(_report(34));
   },
   'Report, several photos': (_Sweep s) async {
-    await s.report(_report(84));
+    await s.report(_reportNamed('eight photos'));
   },
   'Report, some photos without a bone': (_Sweep s) async {
-    await s.report(_report(81));
+    await s.report(_reportNamed('bone and no bone'));
   },
   'Report, name, note and length': (_Sweep s) async {
     await s.report(_report(52, label: _typedName, note: _typedNote));
   },
   'Report, in inches and not saved': (_Sweep s) async {
     await s.open(prefs: <String, Object>{'unit': 1, 'hide_low_conf': true});
-    s.pushRoot(ReportPage(record: _report(60), saved: false, showAnalyzeAnother: true), wide: true);
+    s.pushRoot(ReportPage(record: _reportNamed('femur_22893, 14.5 cm'), saved: false, showAnalyzeAnother: true), wide: true);
     await s.look('unsaved');
   },
   'Report, longest words': (_Sweep s) async {
@@ -893,6 +912,13 @@ List<File> _photos(int n) => <File>[for (int i = 0; i < n; i++) File('no-photo-$
 final List<dynamic> _cases = (jsonDecode(
   File('test/fixtures/on_device_reports.json').readAsStringSync(),
 ) as Map<String, dynamic>)['cases'] as List<dynamic>;
+
+/// A fixture case by its name, so regenerating the fixture can't shift it.
+AnalysisRecord _reportNamed(String name, {String? label, String? note}) {
+  final int i = _cases.indexWhere((dynamic c) => (c as Map<String, dynamic>)['name'] == name);
+  if (i < 0) throw StateError('No fixture case named "$name"');
+  return _report(i, label: label, note: note);
+}
 
 AnalysisRecord _report(int index, {String? label, String? note}) {
   final Map<String, dynamic> c = _cases[index] as Map<String, dynamic>;

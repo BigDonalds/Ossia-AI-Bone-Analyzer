@@ -727,7 +727,7 @@ abstract class AppLocalizations {
   /// No description provided for @animalMammal.
   ///
   /// In en, this message translates to:
-  /// **'Mammal'**
+  /// **'Non-human mammal'**
   String get animalMammal;
 
   /// No description provided for @animalOtherMammalMeaning.
@@ -843,6 +843,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Cut marks'**
   String get damageCutMarks;
+
+  /// No description provided for @damageCombined.
+  ///
+  /// In en, this message translates to:
+  /// **'Damage'**
+  String get damageCombined;
 
   /// No description provided for @damageBurnSigns.
   ///
@@ -1759,7 +1765,7 @@ abstract class AppLocalizations {
   /// How analysis works: what this step does
   ///
   /// In en, this message translates to:
-  /// **'Breaks, cut marks and burning are each checked on their own, so one bone can show all three.'**
+  /// **'Breaks and cut-like marks are shown as one damage value, the higher of the two. Burning is checked on its own, so one bone can show both.'**
   String get phaseDoc6Detail;
 
   /// How analysis works: step title
@@ -3181,7 +3187,7 @@ abstract class AppLocalizations {
   /// No description provided for @resultMarksFooter.
   ///
   /// In en, this message translates to:
-  /// **'Each kind of mark is checked on its own, so a bone can show more than one. Anything at {threshold} or more is flagged.'**
+  /// **'Damage (breaks or cut-like marks) and burning are checked separately, so a bone can show both. Anything at {threshold} or more is flagged.'**
   String resultMarksFooter(String threshold);
 
   /// Section title
@@ -3235,7 +3241,7 @@ abstract class AppLocalizations {
   /// No description provided for @resultAnimalFooter.
   ///
   /// In en, this message translates to:
-  /// **'For mammals, Ossia names the family (like the deer or dog family) when the bone shows it; otherwise it says mammal, bird or reptile. Compare with a known skeleton before relying on it.'**
+  /// **'For mammals, Ossia names the family (like the deer or dog family) when the bone shows it; otherwise it says non-human mammal, bird or reptile. Compare with a known skeleton before relying on it.'**
   String get resultAnimalFooter;
 
   /// Section title
@@ -3778,18 +3784,6 @@ abstract class AppLocalizations {
   /// **'Ossia is made for places with scarce forensic resources, and anyone else can use it too. It identifies a bone from a photo, right on the phone.\n\niPhone and iPad: {appStoreUrl}\nAndroid: {playStoreUrl}'**
   String shareText(String appStoreUrl, String playStoreUrl);
 
-  /// Small card on the Scan tab asking for a store review
-  ///
-  /// In en, this message translates to:
-  /// **'Finding Ossia useful?'**
-  String get scanReviewTitle;
-
-  /// No description provided for @scanReviewBody.
-  ///
-  /// In en, this message translates to:
-  /// **'A short store review helps others find it. Tap to write one.'**
-  String get scanReviewBody;
-
   /// No description provided for @settingsDisclaimer.
   ///
   /// In en, this message translates to:
@@ -3949,7 +3943,7 @@ abstract class AppLocalizations {
   /// No description provided for @privacyChangesBody.
   ///
   /// In en, this message translates to:
-  /// **'If this policy changes, the new version will be here in the app and at github.com/BigDonalds/Ossia-AI-Bone-Analyzer. You can ask questions there, or email danesh.amir2001@gmail.com.'**
+  /// **'If this policy changes, the new version will be here in the app and at ossiaboneid.com/privacy. Questions are welcome by email to contact@ossiaboneid.com.'**
   String get privacyChangesBody;
 
   /// Small label in capitals under a drawing at the top of the status screen. Keep it very short. Under the phone.

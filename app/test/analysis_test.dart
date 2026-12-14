@@ -65,7 +65,9 @@ void main() {
       expect(r.topBone?.display, 'Femur');
       expect(r.part.display, 'Proximal End');
       expect(r.headline, 'Human · Femur');
-      expect(r.damage.flagged, <String>['Fracture']);
+      // Fracture and cut marks are shown as one "Damage" line: the higher of the two.
+      expect(r.damage.flagged, <String>['Damage']);
+      expect(r.damage.damage, closeTo(0.62, 0.001));
       // Weakest of detection (0.88), species (0.93) and element (0.77).
       expect(r.overallConfidence, closeTo(0.77, 0.001));
     });
@@ -229,6 +231,16 @@ void main() {
       expect(boneEntryFor(key), isNotNull, reason: 'missing atlas entry: $key');
     }
     expect(kBoneReference.length, modelClasses.length);
+  });
+
+  test('damage is the higher of fracture and cut marks; burning stays apart', () {
+    const DamageProfile cuts = DamageProfile(fracture: 0.2, cutMarks: 0.7, burnSigns: 0.1);
+    expect(cuts.damage, closeTo(0.7, 0.001));
+    expect(cuts.flagged, <String>['Damage']);
+    // Two weak hints don't add up to a flag.
+    const DamageProfile weak = DamageProfile(fracture: 0.4, cutMarks: 0.4, burnSigns: 0.6);
+    expect(weak.flagged, <String>['Burn signs']);
+    expect(weak.traits.map((MapEntry<String, double> e) => e.key), <String>['damage', 'burn_signs']);
   });
 
   testWidgets('theme resolves colours for both brightnesses', (

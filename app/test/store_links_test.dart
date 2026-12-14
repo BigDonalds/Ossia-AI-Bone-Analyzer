@@ -14,14 +14,13 @@ import 'package:ossia/data/on_device/on_device_model.dart';
 import 'package:ossia/data/server_monitor.dart';
 import 'package:ossia/data/settings_controller.dart';
 import 'package:ossia/l10n/l10n.dart';
-import 'package:ossia/ui/scan/scan_screen.dart';
 import 'package:ossia/ui/settings/settings_screen.dart';
 import 'package:ossia/ui/settings/store_links.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// The Rate and Share rows and the review card. They are behind kStoreLinksLive,
-/// so run this with and without `--dart-define=STORE_LINKS=true`.
+/// The Rate and Share rows in Settings. They are behind kStoreLinksLive,
+/// so run this with and without `--dart-define=STORE_LINKS=false`.
 void main() {
   TestDefaultBinaryMessenger messenger() =>
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
@@ -161,57 +160,6 @@ void main() {
     }
     await finish(t);
   });
-
-  testWidgets('the Scan card waits for three saved reports', (WidgetTester t) async {
-    await show(t, const ScanScreen(), saved: 2);
-    expect(find.text(en().scanReviewTitle), findsNothing);
-    await finish(t);
-    await show(t, const ScanScreen(), saved: 3);
-    expect(find.text(en().scanReviewTitle), kStoreLinksLive ? findsOneWidget : findsNothing);
-    await finish(t);
-  });
-
-  testWidgets('closing the card puts it away for good', (WidgetTester t) async {
-    final SharedPreferences prefs = await show(t, const ScanScreen(), saved: 3);
-    await t.tap(find.byIcon(Icons.close_rounded));
-    await t.pump(const Duration(seconds: 1));
-    expect(find.text(en().scanReviewTitle), findsNothing);
-    expect(prefs.getBool('review_card_dismissed'), isTrue);
-    expect(opened, isEmpty);
-    await finish(t);
-    await t.pumpWidget(
-      ChangeNotifierProvider<SettingsController>(
-        create: (_) => SettingsController(prefs),
-        child: Builder(
-          builder: (BuildContext context) {
-            expect(context.read<SettingsController>().reviewCardDismissed, isTrue);
-            return const SizedBox();
-          },
-        ),
-      ),
-    );
-    await finish(t);
-  }, skip: !kStoreLinksLive);
-
-  testWidgets('tapping the card opens the store and puts it away', (WidgetTester t) async {
-    await show(t, const ScanScreen(), saved: 3);
-    await t.tap(find.text(en().scanReviewTitle));
-    await t.pump(const Duration(seconds: 1));
-    expect(opened, <String>[kPlayStoreUrl]);
-    expect(find.text(en().scanReviewTitle), findsNothing);
-    await finish(t);
-  }, skip: !kStoreLinksLive);
-
-  testWidgets('the card stays if the store page won\'t open', (WidgetTester t) async {
-    opens = false;
-    await show(t, const ScanScreen(), saved: 3);
-    await t.tap(find.text(en().scanReviewTitle));
-    await t.pump(const Duration(milliseconds: 100));
-    expect(find.text(en().storeOpenFailed), findsOneWidget);
-    expect(find.text(en().scanReviewTitle), findsOneWidget);
-    await t.pump(const Duration(seconds: 3));
-    await finish(t);
-  }, skip: !kStoreLinksLive);
 }
 
 AnalysisRecord _record(String id) => AnalysisRecord(

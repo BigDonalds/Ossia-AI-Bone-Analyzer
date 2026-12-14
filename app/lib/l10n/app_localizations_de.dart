@@ -347,7 +347,7 @@ class AppLocalizationsDe extends AppLocalizations {
       'Ratten, Mäuse, Eichhörnchen, Biber und ihre Verwandten';
 
   @override
-  String get animalMammal => 'Säugetier';
+  String get animalMammal => 'Säugetier (kein Mensch)';
 
   @override
   String get animalOtherMammalMeaning =>
@@ -411,6 +411,9 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get damageCutMarks => 'Schnittspuren';
+
+  @override
+  String get damageCombined => 'Schäden';
 
   @override
   String get damageBurnSigns => 'Brandspuren';
@@ -934,7 +937,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get phaseDoc6Detail =>
-      'Brüche, Schnittspuren und Brandspuren werden jeweils einzeln geprüft, sodass ein Knochen auch alle drei zeigen kann.';
+      'Brüche und schnittähnliche Spuren werden als ein Wert „Schäden“ gezeigt, und zwar der höhere der beiden. Brandspuren werden getrennt geprüft, sodass ein Knochen beides zeigen kann.';
 
   @override
   String get phaseDoc7Title => 'Welches Tier?';
@@ -1805,7 +1808,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String resultMarksFooter(String threshold) {
-    return 'Jede Art von Spur wird einzeln geprüft, sodass ein Knochen auch mehrere zeigen kann. Alles ab $threshold wird als auffällig markiert.';
+    return 'Schäden (Brüche oder schnittähnliche Spuren) und Brandspuren werden getrennt geprüft, sodass ein Knochen beides zeigen kann. Alles ab $threshold wird als auffällig markiert.';
   }
 
   @override
@@ -1836,7 +1839,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get resultAnimalFooter =>
-      'Bei Säugetieren nennt Ossia die Familie (etwa Hirsche oder Hunde), wenn der Knochen sie zeigt; sonst nur Säugetier, Vogel oder Reptil. Vergleiche mit einem bekannten Skelett, bevor du dich darauf verlässt.';
+      'Bei Säugetieren nennt Ossia die Familie (etwa Hirsche oder Hunde), wenn der Knochen sie zeigt; sonst nur Säugetier (kein Mensch), Vogel oder Reptil. Vergleiche mit einem bekannten Skelett, bevor du dich darauf verlässt.';
 
   @override
   String get resultMeasurements => 'Maße';
@@ -2168,13 +2171,6 @@ class AppLocalizationsDe extends AppLocalizations {
   }
 
   @override
-  String get scanReviewTitle => 'Ist Ossia nützlich für dich?';
-
-  @override
-  String get scanReviewBody =>
-      'Eine kurze Bewertung im Store hilft anderen, es zu finden. Tippe, um eine zu schreiben.';
-
-  @override
   String get settingsDisclaimer =>
       'Ossia hilft dir, Knochen zu bestimmen. Es ersetzt keine Fachperson, die sich den Knochen selbst ansieht.';
 
@@ -2265,7 +2261,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get privacyChangesBody =>
-      'Wenn sich diese Erklärung ändert, steht die neue Fassung hier in der App und auf github.com/BigDonalds/Ossia-AI-Bone-Analyzer. Fragen kannst du dort stellen oder per E-Mail an danesh.amir2001@gmail.com schicken.';
+      'Wenn sich diese Erklärung ändert, steht die neue Fassung hier in der App und auf ossiaboneid.com/de/privacy. Fragen kannst du per E-Mail an contact@ossiaboneid.com schicken.';
 
   @override
   String get statusYou => 'DU';

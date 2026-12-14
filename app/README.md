@@ -366,10 +366,10 @@ Design notes:
   things side by side stack, and long content scrolls. Only tiny labels with no
   room to grow are capped (`TextFit.tiny`), and a heading or button label only
   comes down for a single word too wide for its line (`TextFit.heading`).
-- Everything that links to the stores (the Rate and Share rows, and the review
-  card on Scan) is behind `kStoreLinksLive` in
-  `lib/ui/settings/store_links.dart`, off until the listings are live. A test
-  build turns it on with `--dart-define=STORE_LINKS=true`.
+- Everything that links to the stores (the Rate and Share rows in Settings) is
+  behind `kStoreLinksLive` in `lib/ui/settings/store_links.dart`, on since
+  1.0.4. A build with `--dart-define=STORE_LINKS=false` leaves them out. The app
+  never asks for a review on its own.
 
 ## Tests
 
@@ -397,8 +397,8 @@ probabilities, and small images must letterbox exactly as in training.
 `test/large_text_test.dart` opens every screen at 200% text in all three
 languages, on phones 320, 360 and 390 wide and on a tablet, with the real fonts,
 and fails on any overflow or on text cut off, off the screen or printed over
-other text. Run it with and without `--dart-define=STORE_LINKS=true`, so the
-store rows and the review card are covered too.
+other text. Run it with and without `--dart-define=STORE_LINKS=false`, so the
+store rows are covered too.
 
 ## Not a diagnosis
 

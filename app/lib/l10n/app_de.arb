@@ -416,9 +416,9 @@
   "@animalRodentMeaning": {
     "description": "English: rats, mice, squirrels, beavers and their kin"
   },
-  "animalMammal": "Säugetier",
+  "animalMammal": "Säugetier (kein Mensch)",
   "@animalMammal": {
-    "description": "English: Mammal"
+    "description": "English: Non-human mammal"
   },
   "animalOtherMammalMeaning": "ein Tier mit Fell, das seine Jungen mit Milch säugt, aus einer Familie, die Ossia nicht benennt, etwa ein Stinktier oder Opossum",
   "@animalOtherMammalMeaning": {
@@ -495,6 +495,10 @@
   "damageCutMarks": "Schnittspuren",
   "@damageCutMarks": {
     "description": "English: Cut marks"
+  },
+  "damageCombined": "Schäden",
+  "@damageCombined": {
+    "description": "English: Damage (breaks and cut-like marks shown as one value, the higher of the two)"
   },
   "damageBurnSigns": "Brandspuren",
   "@damageBurnSigns": {
@@ -614,7 +618,7 @@
   },
   "atlasSkullLm1": "Kranz-, Pfeil-, Lambda- und Schuppennaht",
   "@atlasSkullLm1": {
-    "description": "English: Coronal, sagittal and lambdoid sutures (Bones tab: one thing an expert looks for on this bone)"
+    "description": "English: Coronal, sagittal, lambdoid and squamous sutures (Bones tab: one thing an expert looks for on this bone)"
   },
   "atlasSkullLm2": "Augenhöhlen und die birnenförmige Nasenöffnung (Apertura piriformis)",
   "@atlasSkullLm2": {
@@ -718,7 +722,7 @@
   },
   "atlasFemurSiding": "Halte den Knochen aufrecht, den Kopf oben und die Linea aspera von dir weg. Der Kopf zeigt dann zur Körperseite, von der der Knochen stammt.",
   "@atlasFemurSiding": {
-    "description": "English: Hold the bone upright: the head points medially and the linea aspera faces posteriorly. The side the head points to is the side of the body. (Bones tab: how to tell left from right, or the place in a series)"
+    "description": "English: Hold the bone upright, head at the top, with the linea aspera facing away from you. The head then points to the side of the body the bone comes from. (Bones tab: how to tell left from right, or the place in a series)"
   },
   "atlasTibiaBlurb": "Schienbein; dreieckiger Schaft",
   "@atlasTibiaBlurb": {
@@ -746,7 +750,7 @@
   },
   "atlasTibiaSiding": "Halte ihn aufrecht, den Schienbeinhöcker zu dir und den Innenknöchel unten. Der Innenknöchel zeigt dann zur Körperseite, von der der Knochen stammt.",
   "@atlasTibiaSiding": {
-    "description": "English: The medial malleolus projects on the same side as the body it came from; the tibial tuberosity marks the front. (Bones tab: how to tell left from right, or the place in a series)"
+    "description": "English: Hold it upright with the tibial tuberosity facing you and the malleolus at the bottom. The medial malleolus then points to the side of the body the bone comes from. (Bones tab: how to tell left from right, or the place in a series)"
   },
   "atlasHumerusBlurb": "Oberarm, von der Schulter bis zum Ellenbogen",
   "@atlasHumerusBlurb": {
@@ -754,7 +758,7 @@
   },
   "atlasHumerusSummary": "Der Oberarmknochen, vom Schultergelenk bis zum Ellenbogen. Der längste Knochen des Arms.",
   "@atlasHumerusSummary": {
-    "description": "English: The upper arm bone, running from the shoulder joint to the elbow. Second only to the femur in length. (Bones tab, anatomy text for experts. Keep the Latin terms where your language uses them)"
+    "description": "English: The upper arm bone, running from the shoulder joint to the elbow. The longest bone of the arm. (Bones tab, anatomy text for experts. Keep the Latin terms where your language uses them)"
   },
   "atlasHumerusLm1": "Runder Kopf mit großem und kleinem Höcker",
   "@atlasHumerusLm1": {
@@ -774,7 +778,7 @@
   },
   "atlasHumerusSiding": "Halte ihn aufrecht, den Kopf oben und die Fossa olecrani von dir weg. Der Kopf zeigt dann zur Körperseite, von der der Knochen stammt.",
   "@atlasHumerusSiding": {
-    "description": "English: Stand it upright with the head facing you: the olecranon fossa sits posteriorly, and the head turns medially toward the body midline. (Bones tab: how to tell left from right, or the place in a series)"
+    "description": "English: Hold it upright, head at the top, with the olecranon fossa facing away from you. The head then points to the side of the body the bone comes from. (Bones tab: how to tell left from right, or the place in a series)"
   },
   "atlasRadiusBlurb": "Äußerer Unterarmknochen, auf der Daumenseite",
   "@atlasRadiusBlurb": {
@@ -802,7 +806,7 @@
   },
   "atlasRadiusSiding": "Halte ihn mit dem kleinen Kopf nach oben und der flachen Handflächenseite des breiten Endes zu dir. Der Griffelfortsatz zeigt dann zur Gegenseite: nach links bei einer rechten Speiche.",
   "@atlasRadiusSiding": {
-    "description": "English: The small head is proximal and the broad end distal; the styloid process points laterally, away from the midline. (Bones tab: how to tell left from right, or the place in a series)"
+    "description": "English: Hold it with the small head up and the flat palm side of the broad end facing you. The styloid process then points to the opposite side: left for a right radius. (Bones tab: how to tell left from right, or the place in a series)"
   },
   "atlasUlnaBlurb": "Innerer Unterarmknochen; die Ellenbogenspitze",
   "@atlasUlnaBlurb": {
@@ -830,7 +834,7 @@
   },
   "atlasUlnaSiding": "Halte sie mit dem Olecranon nach oben und der Incisura trochlearis zu dir. Die Incisura radialis, in der die Speiche sitzt, zeigt dann zur Gegenseite: nach links bei einer rechten Elle.",
   "@atlasUlnaSiding": {
-    "description": "English: The trochlear notch opens anteriorly; with the olecranon up and the notch facing you, the shaft curves toward the body side. (Bones tab: how to tell left from right, or the place in a series)"
+    "description": "English: Hold it with the olecranon up and the trochlear notch facing you. The radial notch, where the radius sits, then faces the opposite side: left for a right ulna. (Bones tab: how to tell left from right, or the place in a series)"
   },
   "atlasScapulaBlurb": "Schulterblatt; dünne dreieckige Platte",
   "@atlasScapulaBlurb": {
@@ -858,7 +862,7 @@
   },
   "atlasScapulaSiding": "Halte es mit der Gräte zu dir und dem Acromion oben. Die Gelenkpfanne zeigt dann zur Körperseite, von der der Knochen stammt.",
   "@atlasScapulaSiding": {
-    "description": "English: The glenoid fossa faces laterally and the spine sits on the posterior surface; the side the fossa faces is the side of the body. (Bones tab: how to tell left from right, or the place in a series)"
+    "description": "English: Hold it with the spine facing you and the acromion at the top. The glenoid fossa then points to the side of the body the bone comes from. (Bones tab: how to tell left from right, or the place in a series)"
   },
   "atlasOsCoxaBlurb": "Hüftbein; bester Hinweis auf das Geschlecht",
   "@atlasOsCoxaBlurb": {
@@ -886,7 +890,7 @@
   },
   "atlasOsCoxaSiding": "Richte die Darmbeinschaufel nach oben und die Hüftpfanne nach außen: Das Schambein liegt vorn, die Incisura ischiadica öffnet sich nach hinten. So an die eigene Hüfte gehalten, passt es zu der Seite, von der es stammt.",
   "@atlasOsCoxaSiding": {
-    "description": "English: Point the iliac blade up and the acetabulum out: the pubis sits anteriorly and the sciatic notch opens posteriorly. (Bones tab: how to tell left from right, or the place in a series)"
+    "description": "English: Point the iliac blade up and the acetabulum out: the pubis sits anteriorly and the sciatic notch opens posteriorly. Held this way against your own hip, it matches the side it comes from. (Bones tab: how to tell left from right, or the place in a series)"
   },
   "atlasOsCoxaAka": "Os innominatum, Hüftbein",
   "@atlasOsCoxaAka": {
@@ -950,11 +954,11 @@
   },
   "atlasRib1112Blurb": "Freie Rippen; kurz, ohne Verbindung zum Brustbein",
   "@atlasRib1112Blurb": {
-    "description": "English: Floating ribs; short and unattached (Bones tab: one line under the bone name in the list)"
+    "description": "English: Floating ribs; short, free of the sternum (Bones tab: one line under the bone name in the list)"
   },
   "atlasRib1112Summary": "Die freien Rippen. Kurz, spitz zulaufend und nicht mit dem Brustbein verbunden – deshalb fehlen ihnen die meisten Merkmale einer typischen Rippe.",
   "@atlasRib1112Summary": {
-    "description": "English: The floating ribs. Short, tapering and unattached at the front, which is why they lack most of the features a typical rib carries. (Bones tab, anatomy text for experts. Keep the Latin terms where your language uses them)"
+    "description": "English: The floating ribs. Short, tapering and unattached to the sternum, which is why they lack most of the features a typical rib carries. (Bones tab, anatomy text for experts. Keep the Latin terms where your language uses them)"
   },
   "atlasRib1112Lm1": "Eine einzelne Gelenkfläche am Kopf",
   "@atlasRib1112Lm1": {
@@ -1054,7 +1058,7 @@
   },
   "atlasLumbarLm4": "Processus mamillares an den oberen Gelenkfortsätzen",
   "@atlasLumbarLm4": {
-    "description": "English: Mammillary processes on the superior articular facets (Bones tab: one thing an expert looks for on this bone)"
+    "description": "English: Mammillary processes on the superior articular processes (Bones tab: one thing an expert looks for on this bone)"
   },
   "atlasLumbarSiding": "Symmetrisch. L5 erkennt man an seiner Keilform: Wo er auf das Kreuzbein trifft, ist er vorn höher als hinten.",
   "@atlasLumbarSiding": {
@@ -1104,9 +1108,9 @@
   "@phaseDoc6Title": {
     "description": "English: Marks and damage (How analysis works: step title)"
   },
-  "phaseDoc6Detail": "Brüche, Schnittspuren und Brandspuren werden jeweils einzeln geprüft, sodass ein Knochen auch alle drei zeigen kann.",
+  "phaseDoc6Detail": "Brüche und schnittähnliche Spuren werden als ein Wert „Schäden“ gezeigt, und zwar der höhere der beiden. Brandspuren werden getrennt geprüft, sodass ein Knochen beides zeigen kann.",
   "@phaseDoc6Detail": {
-    "description": "English: Breaks, cut marks and burning are each checked on their own, so one bone can show all three. (How analysis works: what this step does)"
+    "description": "English: Breaks and cut-like marks are shown as one damage value, the higher of the two. Burning is checked on its own, so one bone can show both. (How analysis works: what this step does)"
   },
   "phaseDoc7Title": "Welches Tier?",
   "@phaseDoc7Title": {
@@ -2052,9 +2056,9 @@
   "@resultNoMarks": {
     "description": "English: No marks flagged (Sticker when no damage was found)"
   },
-  "resultMarksFooter": "Jede Art von Spur wird einzeln geprüft, sodass ein Knochen auch mehrere zeigen kann. Alles ab {threshold} wird als auffällig markiert.",
+  "resultMarksFooter": "Schäden (Brüche oder schnittähnliche Spuren) und Brandspuren werden getrennt geprüft, sodass ein Knochen beides zeigen kann. Alles ab {threshold} wird als auffällig markiert.",
   "@resultMarksFooter": {
-    "description": "English: Each kind of mark is checked on its own, so a bone can show more than one. Anything at {threshold} or more is flagged."
+    "description": "English: Damage (breaks or cut-like marks) and burning are checked separately, so a bone can show both. Anything at {threshold} or more is flagged."
   },
   "resultAgeSex": "Alter und Geschlecht",
   "@resultAgeSex": {
@@ -2088,9 +2092,9 @@
   "@resultUndeterminedBody": {
     "description": "English: It looks like an animal bone, but no animal group stood out enough to name."
   },
-  "resultAnimalFooter": "Bei Säugetieren nennt Ossia die Familie (etwa Hirsche oder Hunde), wenn der Knochen sie zeigt; sonst nur Säugetier, Vogel oder Reptil. Vergleiche mit einem bekannten Skelett, bevor du dich darauf verlässt.",
+  "resultAnimalFooter": "Bei Säugetieren nennt Ossia die Familie (etwa Hirsche oder Hunde), wenn der Knochen sie zeigt; sonst nur Säugetier (kein Mensch), Vogel oder Reptil. Vergleiche mit einem bekannten Skelett, bevor du dich darauf verlässt.",
   "@resultAnimalFooter": {
-    "description": "English: For mammals, Ossia names the family (like the deer or dog family) when the bone shows it; otherwise it says mammal, bird or reptile. Compare with a known skeleton before relying on it."
+    "description": "English: For mammals, Ossia names the family (like the deer or dog family) when the bone shows it; otherwise it says non-human mammal, bird or reptile. Compare with a known skeleton before relying on it."
   },
   "resultMeasurements": "Maße",
   "@resultMeasurements": {
@@ -2456,14 +2460,6 @@
       "playStoreUrl": { "type": "String" }
     }
   },
-  "scanReviewTitle": "Ist Ossia nützlich für dich?",
-  "@scanReviewTitle": {
-    "description": "English: Finding Ossia useful?"
-  },
-  "scanReviewBody": "Eine kurze Bewertung im Store hilft anderen, es zu finden. Tippe, um eine zu schreiben.",
-  "@scanReviewBody": {
-    "description": "English: A short store review helps others find it. Tap to write one."
-  },
   "settingsDisclaimer": "Ossia hilft dir, Knochen zu bestimmen. Es ersetzt keine Fachperson, die sich den Knochen selbst ansieht.",
   "@settingsDisclaimer": {
     "description": "English: Ossia helps you identify bones. It is not a replacement for an expert looking at the bone in person."
@@ -2529,7 +2525,7 @@
   "privacyPermissionsTitle": "Worum Ossia bittet",
   "privacyPermissionsBody": "Kamera: um einen Knochen zu fotografieren. Fotos: Ossia sieht nur die Fotos, die du auswählst. Lokales Netzwerk: um deinen Computer für die Online-Analyse zu erreichen, falls dein Handy danach fragt. Ossia nimmt nie Ton auf und nutzt nie deinen Standort.",
   "privacyChangesTitle": "Änderungen und Fragen",
-  "privacyChangesBody": "Wenn sich diese Erklärung ändert, steht die neue Fassung hier in der App und auf github.com/BigDonalds/Ossia-AI-Bone-Analyzer. Fragen kannst du dort stellen oder per E-Mail an danesh.amir2001@gmail.com schicken.",
+  "privacyChangesBody": "Wenn sich diese Erklärung ändert, steht die neue Fassung hier in der App und auf ossiaboneid.com/de/privacy. Fragen kannst du per E-Mail an contact@ossiaboneid.com schicken.",
   "@aboutWarning": {
     "description": "English: Results are a best guess, not a final answer. Don’t use them for medical, legal or police decisions without a bone expert checking the bone in person."
   },

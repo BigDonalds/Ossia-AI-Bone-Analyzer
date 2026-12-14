@@ -416,9 +416,9 @@
   "@animalRodentMeaning": {
     "description": "English: rats, mice, squirrels, beavers and their kin"
   },
-  "animalMammal": "ثديي",
+  "animalMammal": "ثديي غير بشري",
   "@animalMammal": {
-    "description": "English: Mammal"
+    "description": "English: Non-human mammal"
   },
   "animalOtherMammalMeaning": "حيوان ذو فرو يُرضع صغاره، من فصيلة لا يسمّيها Ossia، مثل الظربان أو الأبوسوم",
   "@animalOtherMammalMeaning": {
@@ -495,6 +495,10 @@
   "damageCutMarks": "آثار قطع",
   "@damageCutMarks": {
     "description": "English: Cut marks"
+  },
+  "damageCombined": "أضرار",
+  "@damageCombined": {
+    "description": "English: Damage (breaks and cut-like marks shown as one value, the higher of the two)"
   },
   "damageBurnSigns": "آثار حرق",
   "@damageBurnSigns": {
@@ -614,7 +618,7 @@
   },
   "atlasSkullLm1": "الدروز الإكليلي والسهمي واللامي والحرشفي",
   "@atlasSkullLm1": {
-    "description": "English: Coronal, sagittal and lambdoid sutures (Bones tab: one thing an expert looks for on this bone)"
+    "description": "English: Coronal, sagittal, lambdoid and squamous sutures (Bones tab: one thing an expert looks for on this bone)"
   },
   "atlasSkullLm2": "محجرا العينين والفتحة الكمثرية (الأنفية)",
   "@atlasSkullLm2": {
@@ -718,7 +722,7 @@
   },
   "atlasFemurSiding": "أمسك العظم عموديًا والرأس في الأعلى، بحيث يكون الخط الخشن بعيدًا عنك. عندها يشير الرأس إلى جهة الجسم التي جاء منها العظم.",
   "@atlasFemurSiding": {
-    "description": "English: Hold the bone upright: the head points medially and the linea aspera faces posteriorly. The side the head points to is the side of the body. (Bones tab: how to tell left from right, or the place in a series)"
+    "description": "English: Hold the bone upright, head at the top, with the linea aspera facing away from you. The head then points to the side of the body the bone comes from. (Bones tab: how to tell left from right, or the place in a series)"
   },
   "atlasTibiaBlurb": "عظم القصبة؛ جسم مثلث المقطع",
   "@atlasTibiaBlurb": {
@@ -746,7 +750,7 @@
   },
   "atlasTibiaSiding": "أمسكه عموديًا والحدبة الظنبوبية مواجهة لك والكعب في الأسفل. عندها يشير الكعب الإنسي إلى جهة الجسم التي جاء منها العظم.",
   "@atlasTibiaSiding": {
-    "description": "English: The medial malleolus projects on the same side as the body it came from; the tibial tuberosity marks the front. (Bones tab: how to tell left from right, or the place in a series)"
+    "description": "English: Hold it upright with the tibial tuberosity facing you and the malleolus at the bottom. The medial malleolus then points to the side of the body the bone comes from. (Bones tab: how to tell left from right, or the place in a series)"
   },
   "atlasHumerusBlurb": "أعلى الذراع، من الكتف إلى المرفق",
   "@atlasHumerusBlurb": {
@@ -754,7 +758,7 @@
   },
   "atlasHumerusSummary": "عظم أعلى الذراع، يمتد من مفصل الكتف إلى المرفق. وهو أطول عظام الذراع.",
   "@atlasHumerusSummary": {
-    "description": "English: The upper arm bone, running from the shoulder joint to the elbow. Second only to the femur in length. (Bones tab, anatomy text for experts. Keep the Latin terms where your language uses them)"
+    "description": "English: The upper arm bone, running from the shoulder joint to the elbow. The longest bone of the arm. (Bones tab, anatomy text for experts. Keep the Latin terms where your language uses them)"
   },
   "atlasHumerusLm1": "رأس مستدير مع الحديبتين الكبرى والصغرى",
   "@atlasHumerusLm1": {
@@ -774,7 +778,7 @@
   },
   "atlasHumerusSiding": "أمسكه عموديًا والرأس في الأعلى، بحيث تكون الحفرة الزجية بعيدة عنك. عندها يشير الرأس إلى جهة الجسم التي جاء منها العظم.",
   "@atlasHumerusSiding": {
-    "description": "English: Stand it upright with the head facing you: the olecranon fossa sits posteriorly, and the head turns medially toward the body midline. (Bones tab: how to tell left from right, or the place in a series)"
+    "description": "English: Hold it upright, head at the top, with the olecranon fossa facing away from you. The head then points to the side of the body the bone comes from. (Bones tab: how to tell left from right, or the place in a series)"
   },
   "atlasRadiusBlurb": "العظم الوحشي في الساعد، في جهة الإبهام",
   "@atlasRadiusBlurb": {
@@ -802,7 +806,7 @@
   },
   "atlasRadiusSiding": "أمسكه والرأس الصغير في الأعلى، والوجه المسطح للطرف العريض (جهة راحة اليد) مواجهًا لك. عندها يشير الناتئ الإبري إلى الجهة المعاكسة: إلى اليسار في الكعبرة اليمنى.",
   "@atlasRadiusSiding": {
-    "description": "English: The small head is proximal and the broad end distal; the styloid process points laterally, away from the midline. (Bones tab: how to tell left from right, or the place in a series)"
+    "description": "English: Hold it with the small head up and the flat palm side of the broad end facing you. The styloid process then points to the opposite side: left for a right radius. (Bones tab: how to tell left from right, or the place in a series)"
   },
   "atlasUlnaBlurb": "العظم الإنسي في الساعد؛ رأس المرفق",
   "@atlasUlnaBlurb": {
@@ -830,7 +834,7 @@
   },
   "atlasUlnaSiding": "أمسكه والزُّج في الأعلى والثلمة البكرية مواجهة لك. عندها تتجه الثلمة الكعبرية، حيث تستقر الكعبرة، إلى الجهة المعاكسة: إلى اليسار في الزند الأيمن.",
   "@atlasUlnaSiding": {
-    "description": "English: The trochlear notch opens anteriorly; with the olecranon up and the notch facing you, the shaft curves toward the body side. (Bones tab: how to tell left from right, or the place in a series)"
+    "description": "English: Hold it with the olecranon up and the trochlear notch facing you. The radial notch, where the radius sits, then faces the opposite side: left for a right ulna. (Bones tab: how to tell left from right, or the place in a series)"
   },
   "atlasScapulaBlurb": "لوح الكتف؛ صفيحة رقيقة مثلثة",
   "@atlasScapulaBlurb": {
@@ -858,7 +862,7 @@
   },
   "atlasScapulaSiding": "أمسكه والشوكة مواجهة لك والأخرم في الأعلى. عندها تشير الحفرة العنابية إلى جهة الجسم التي جاء منها العظم.",
   "@atlasScapulaSiding": {
-    "description": "English: The glenoid fossa faces laterally and the spine sits on the posterior surface; the side the fossa faces is the side of the body. (Bones tab: how to tell left from right, or the place in a series)"
+    "description": "English: Hold it with the spine facing you and the acromion at the top. The glenoid fossa then points to the side of the body the bone comes from. (Bones tab: how to tell left from right, or the place in a series)"
   },
   "atlasOsCoxaBlurb": "عظم الورك؛ أفضل مؤشر على الجنس",
   "@atlasOsCoxaBlurb": {
@@ -886,7 +890,7 @@
   },
   "atlasOsCoxaSiding": "وجّه جناح الحرقفة إلى الأعلى والحُق إلى الخارج: تقع العانة في الأمام وتنفتح الثلمة الوركية نحو الخلف. وإذا أمسكته هكذا على وركك، طابق الجهة التي جاء منها.",
   "@atlasOsCoxaSiding": {
-    "description": "English: Point the iliac blade up and the acetabulum out: the pubis sits anteriorly and the sciatic notch opens posteriorly. (Bones tab: how to tell left from right, or the place in a series)"
+    "description": "English: Point the iliac blade up and the acetabulum out: the pubis sits anteriorly and the sciatic notch opens posteriorly. Held this way against your own hip, it matches the side it comes from. (Bones tab: how to tell left from right, or the place in a series)"
   },
   "atlasOsCoxaAka": "العظم الغُفل، عظم الورك",
   "@atlasOsCoxaAka": {
@@ -950,11 +954,11 @@
   },
   "atlasRib1112Blurb": "الضلوع العائمة؛ قصيرة وغير متصلة بعظم القص",
   "@atlasRib1112Blurb": {
-    "description": "English: Floating ribs; short and unattached (Bones tab: one line under the bone name in the list)"
+    "description": "English: Floating ribs; short, free of the sternum (Bones tab: one line under the bone name in the list)"
   },
   "atlasRib1112Summary": "الضلوع العائمة. قصيرة ومستدقة وغير متصلة بعظم القص، ولهذا تفتقر إلى معظم ملامح الضلع النموذجي.",
   "@atlasRib1112Summary": {
-    "description": "English: The floating ribs. Short, tapering and unattached at the front, which is why they lack most of the features a typical rib carries. (Bones tab, anatomy text for experts. Keep the Latin terms where your language uses them)"
+    "description": "English: The floating ribs. Short, tapering and unattached to the sternum, which is why they lack most of the features a typical rib carries. (Bones tab, anatomy text for experts. Keep the Latin terms where your language uses them)"
   },
   "atlasRib1112Lm1": "وجيه مفصلي واحد على الرأس",
   "@atlasRib1112Lm1": {
@@ -1054,7 +1058,7 @@
   },
   "atlasLumbarLm4": "نواتئ حلمية على النواتئ المفصلية العلوية",
   "@atlasLumbarLm4": {
-    "description": "English: Mammillary processes on the superior articular facets (Bones tab: one thing an expert looks for on this bone)"
+    "description": "English: Mammillary processes on the superior articular processes (Bones tab: one thing an expert looks for on this bone)"
   },
   "atlasLumbarSiding": "متناظرة. تُعرف الفقرة L5 بشكلها الإسفيني، فارتفاعها من الأمام أكبر منه من الخلف حيث تلتقي بالعجز.",
   "@atlasLumbarSiding": {
@@ -1104,9 +1108,9 @@
   "@phaseDoc6Title": {
     "description": "English: Marks and damage (How analysis works: step title)"
   },
-  "phaseDoc6Detail": "يُفحص كل من الكسور وآثار القطع والحرق على حدة، لذا قد يُظهر عظم واحد الثلاثة معًا.",
+  "phaseDoc6Detail": "تُعرض الكسور والآثار الشبيهة بآثار القطع كقيمة واحدة باسم «أضرار»، هي الأعلى بين القيمتين. ويُفحص الحرق على حدة، لذا قد يُظهر العظم الواحد كليهما.",
   "@phaseDoc6Detail": {
-    "description": "English: Breaks, cut marks and burning are each checked on their own, so one bone can show all three. (How analysis works: what this step does)"
+    "description": "English: Breaks and cut-like marks are shown as one damage value, the higher of the two. Burning is checked on its own, so one bone can show both. (How analysis works: what this step does)"
   },
   "phaseDoc7Title": "أي حيوان؟",
   "@phaseDoc7Title": {
@@ -2052,9 +2056,9 @@
   "@resultNoMarks": {
     "description": "English: No marks flagged (Sticker when no damage was found)"
   },
-  "resultMarksFooter": "يُفحص كل نوع من الآثار على حدة، فقد تظهر على العظمة أكثر من أثر. يُنبَّه إلى كل ما يبلغ {threshold} أو أكثر.",
+  "resultMarksFooter": "تُفحص الأضرار (الكسور أو الآثار الشبيهة بآثار القطع) والحرق كلٌّ على حدة، فقد يظهر على العظمة كلاهما. يُنبَّه إلى كل ما يبلغ {threshold} أو أكثر.",
   "@resultMarksFooter": {
-    "description": "English: Each kind of mark is checked on its own, so a bone can show more than one. Anything at {threshold} or more is flagged."
+    "description": "English: Damage (breaks or cut-like marks) and burning are checked separately, so a bone can show both. Anything at {threshold} or more is flagged."
   },
   "resultAgeSex": "العمر والجنس",
   "@resultAgeSex": {
@@ -2088,9 +2092,9 @@
   "@resultUndeterminedBody": {
     "description": "English: It looks like an animal bone, but no animal group stood out enough to name."
   },
-  "resultAnimalFooter": "في الثدييات يسمّي Ossia الفصيلة (مثل فصيلة الأيائل أو الكلاب) حين تُظهرها العظمة، وإلا فيقول ثديي أو طائر أو زاحف. قارن مع هيكل عظمي معروف قبل الاعتماد عليه.",
+  "resultAnimalFooter": "في الثدييات يسمّي Ossia الفصيلة (مثل فصيلة الأيائل أو الكلاب) حين تُظهرها العظمة، وإلا فيقول ثديي غير بشري أو طائر أو زاحف. قارن مع هيكل عظمي معروف قبل الاعتماد عليه.",
   "@resultAnimalFooter": {
-    "description": "English: For mammals, Ossia names the family (like the deer or dog family) when the bone shows it; otherwise it says mammal, bird or reptile. Compare with a known skeleton before relying on it."
+    "description": "English: For mammals, Ossia names the family (like the deer or dog family) when the bone shows it; otherwise it says non-human mammal, bird or reptile. Compare with a known skeleton before relying on it."
   },
   "resultMeasurements": "القياسات",
   "@resultMeasurements": {
@@ -2456,14 +2460,6 @@
       "playStoreUrl": { "type": "String" }
     }
   },
-  "scanReviewTitle": "هل وجدت Ossia مفيدًا؟",
-  "@scanReviewTitle": {
-    "description": "English: Finding Ossia useful?"
-  },
-  "scanReviewBody": "يساعد تقييم قصير في المتجر الآخرين على العثور عليه. اضغط لكتابة تقييم.",
-  "@scanReviewBody": {
-    "description": "English: A short store review helps others find it. Tap to write one."
-  },
   "settingsDisclaimer": "يساعدك Ossia على التعرف على العظام، لكنه لا يغني عن خبير يفحص العظمة بنفسه.",
   "@settingsDisclaimer": {
     "description": "English: Ossia helps you identify bones. It is not a replacement for an expert looking at the bone in person."
@@ -2529,7 +2525,7 @@
   "privacyPermissionsTitle": "ما يطلبه Ossia",
   "privacyPermissionsBody": "الكاميرا: لتصوير العظمة. الصور: لا يرى Ossia إلا الصور التي تختارها. الشبكة المحلية: للوصول إلى حاسوبك من أجل التحليل عبر الإنترنت، إذا طلب هاتفك ذلك. لا يسجّل Ossia الصوت أبدًا ولا يستخدم موقعك.",
   "privacyChangesTitle": "التغييرات والأسئلة",
-  "privacyChangesBody": "إذا تغيّرت هذه السياسة فستجد النسخة الجديدة هنا في التطبيق وعلى صفحة المشروع:\ngithub.com/BigDonalds/Ossia-AI-Bone-Analyzer\nويمكنك طرح أسئلتك هناك أو إرسالها بالبريد إلى:\ndanesh.amir2001@gmail.com",
+  "privacyChangesBody": "إذا تغيّرت هذه السياسة فستجد النسخة الجديدة هنا في التطبيق وعلى الموقع:\nossiaboneid.com/ar/privacy\nويمكنك إرسال أسئلتك بالبريد الإلكتروني إلى:\ncontact@ossiaboneid.com",
   "@aboutWarning": {
     "description": "English: Results are a best guess, not a final answer. Don’t use them for medical, legal or police decisions without a bone expert checking the bone in person."
   },

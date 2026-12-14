@@ -149,9 +149,11 @@ extension Labels on AppLocalizations {
         : partName(part);
   }
 
-  /// Takes the server's keys ('cut_marks') or the older English names
-  /// ('Cut marks') that [DamageProfile.flagged] gives.
+  /// Takes the keys [DamageProfile.traits] gives ('damage', 'burn_signs') or
+  /// the English names [DamageProfile.flagged] gives ('Damage', 'Burn signs').
+  /// 'fracture' and 'cut_marks' (the model's own keys) are kept for older code.
   String damageName(String key) => switch (key) {
+        'damage' || 'Damage' => damageCombined,
         'fracture' || 'Fracture' => damageFracture,
         'cut_marks' || 'Cut marks' => damageCutMarks,
         'burn_signs' || 'Burn signs' => damageBurnSigns,

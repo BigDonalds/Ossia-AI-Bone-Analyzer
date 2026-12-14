@@ -395,8 +395,8 @@ const List<PhaseDoc> kPhaseDocs = <PhaseDoc>[
   PhaseDoc(5, 'Whole or broken?',
       'A quick yes or no: is the bone complete, or only a fragment?'),
   PhaseDoc(6, 'Marks and damage',
-      'Breaks, cut marks and burning are each checked on their own, so one '
-      'bone can show all three.'),
+      'Breaks and cut-like marks are shown as one damage value, the higher of '
+      'the two. Burning is checked on its own, so one bone can show both.'),
   PhaseDoc(7, 'Which animal?',
       'For animal bones: mammal, bird or reptile. For mammals, also the '
       'family, like the dog, deer, cattle, pig, cat, bear, rabbit, raccoon or '

@@ -345,7 +345,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'rats, mice, squirrels, beavers and their kin';
 
   @override
-  String get animalMammal => 'Mammal';
+  String get animalMammal => 'Non-human mammal';
 
   @override
   String get animalOtherMammalMeaning =>
@@ -408,6 +408,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get damageCutMarks => 'Cut marks';
+
+  @override
+  String get damageCombined => 'Damage';
 
   @override
   String get damageBurnSigns => 'Burn signs';
@@ -919,7 +922,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get phaseDoc6Detail =>
-      'Breaks, cut marks and burning are each checked on their own, so one bone can show all three.';
+      'Breaks and cut-like marks are shown as one damage value, the higher of the two. Burning is checked on its own, so one bone can show both.';
 
   @override
   String get phaseDoc7Title => 'Which animal?';
@@ -1781,7 +1784,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String resultMarksFooter(String threshold) {
-    return 'Each kind of mark is checked on its own, so a bone can show more than one. Anything at $threshold or more is flagged.';
+    return 'Damage (breaks or cut-like marks) and burning are checked separately, so a bone can show both. Anything at $threshold or more is flagged.';
   }
 
   @override
@@ -1812,7 +1815,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get resultAnimalFooter =>
-      'For mammals, Ossia names the family (like the deer or dog family) when the bone shows it; otherwise it says mammal, bird or reptile. Compare with a known skeleton before relying on it.';
+      'For mammals, Ossia names the family (like the deer or dog family) when the bone shows it; otherwise it says non-human mammal, bird or reptile. Compare with a known skeleton before relying on it.';
 
   @override
   String get resultMeasurements => 'Measurements';
@@ -2142,13 +2145,6 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get scanReviewTitle => 'Finding Ossia useful?';
-
-  @override
-  String get scanReviewBody =>
-      'A short store review helps others find it. Tap to write one.';
-
-  @override
   String get settingsDisclaimer =>
       'Ossia helps you identify bones. It is not a replacement for an expert looking at the bone in person.';
 
@@ -2239,7 +2235,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get privacyChangesBody =>
-      'If this policy changes, the new version will be here in the app and at github.com/BigDonalds/Ossia-AI-Bone-Analyzer. You can ask questions there, or email danesh.amir2001@gmail.com.';
+      'If this policy changes, the new version will be here in the app and at ossiaboneid.com/privacy. Questions are welcome by email to contact@ossiaboneid.com.';
 
   @override
   String get statusYou => 'YOU';

@@ -57,17 +57,15 @@ class FindCard extends StatelessWidget {
     return math.min(rowWidth * TextFit.scale(context), MediaQuery.sizeOf(context).width - 56);
   }
 
-  /// Lines kept for [titles] on cards [width] wide: two when any needs them,
-  /// and under large text as many as the longest takes.
+  /// Lines kept for [titles] on cards [width] wide: as many as the longest
+  /// takes, up to four below the large-text cap and with no limit above it.
   static int linesFor(BuildContext context, List<String> titles, TextStyle style, double width) {
-    if (TextFit.large(context)) {
-      final double one = measureLine(context, style, titles);
-      return titles
-          .map((String t) =>
-              (TextFit.height(context, t, style, maxWidth: titleRoom(width)) / one).ceil())
-          .fold(1, math.max);
-    }
-    return titles.any((String t) => TextFit.width(context, t, style) > titleRoom(width)) ? 2 : 1;
+    final double one = measureLine(context, style, titles);
+    final int most = titles
+        .map((String t) =>
+            (TextFit.height(context, t, style, maxWidth: titleRoom(width)) / one).ceil())
+        .fold(1, math.max);
+    return TextFit.large(context) ? most : math.min(most, 4);
   }
 
   /// A card's height, its shadow included, when it is [width] wide: the photo

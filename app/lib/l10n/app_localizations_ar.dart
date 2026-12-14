@@ -373,7 +373,7 @@ class AppLocalizationsAr extends AppLocalizations {
       'الجرذان والفئران والسناجب والقنادس وأقاربها';
 
   @override
-  String get animalMammal => 'ثديي';
+  String get animalMammal => 'ثديي غير بشري';
 
   @override
   String get animalOtherMammalMeaning =>
@@ -436,6 +436,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get damageCutMarks => 'آثار قطع';
+
+  @override
+  String get damageCombined => 'أضرار';
 
   @override
   String get damageBurnSigns => 'آثار حرق';
@@ -935,7 +938,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get phaseDoc6Detail =>
-      'يُفحص كل من الكسور وآثار القطع والحرق على حدة، لذا قد يُظهر عظم واحد الثلاثة معًا.';
+      'تُعرض الكسور والآثار الشبيهة بآثار القطع كقيمة واحدة باسم «أضرار»، هي الأعلى بين القيمتين. ويُفحص الحرق على حدة، لذا قد يُظهر العظم الواحد كليهما.';
 
   @override
   String get phaseDoc7Title => 'أي حيوان؟';
@@ -1864,7 +1867,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String resultMarksFooter(String threshold) {
-    return 'يُفحص كل نوع من الآثار على حدة، فقد تظهر على العظمة أكثر من أثر. يُنبَّه إلى كل ما يبلغ $threshold أو أكثر.';
+    return 'تُفحص الأضرار (الكسور أو الآثار الشبيهة بآثار القطع) والحرق كلٌّ على حدة، فقد يظهر على العظمة كلاهما. يُنبَّه إلى كل ما يبلغ $threshold أو أكثر.';
   }
 
   @override
@@ -1895,7 +1898,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get resultAnimalFooter =>
-      'في الثدييات يسمّي Ossia الفصيلة (مثل فصيلة الأيائل أو الكلاب) حين تُظهرها العظمة، وإلا فيقول ثديي أو طائر أو زاحف. قارن مع هيكل عظمي معروف قبل الاعتماد عليه.';
+      'في الثدييات يسمّي Ossia الفصيلة (مثل فصيلة الأيائل أو الكلاب) حين تُظهرها العظمة، وإلا فيقول ثديي غير بشري أو طائر أو زاحف. قارن مع هيكل عظمي معروف قبل الاعتماد عليه.';
 
   @override
   String get resultMeasurements => 'القياسات';
@@ -2249,13 +2252,6 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get scanReviewTitle => 'هل وجدت Ossia مفيدًا؟';
-
-  @override
-  String get scanReviewBody =>
-      'يساعد تقييم قصير في المتجر الآخرين على العثور عليه. اضغط لكتابة تقييم.';
-
-  @override
   String get settingsDisclaimer =>
       'يساعدك Ossia على التعرف على العظام، لكنه لا يغني عن خبير يفحص العظمة بنفسه.';
 
@@ -2346,7 +2342,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get privacyChangesBody =>
-      'إذا تغيّرت هذه السياسة فستجد النسخة الجديدة هنا في التطبيق وعلى صفحة المشروع:\ngithub.com/BigDonalds/Ossia-AI-Bone-Analyzer\nويمكنك طرح أسئلتك هناك أو إرسالها بالبريد إلى:\ndanesh.amir2001@gmail.com';
+      'إذا تغيّرت هذه السياسة فستجد النسخة الجديدة هنا في التطبيق وعلى الموقع:\nossiaboneid.com/ar/privacy\nويمكنك إرسال أسئلتك بالبريد الإلكتروني إلى:\ncontact@ossiaboneid.com';
 
   @override
   String get statusYou => 'أنت';

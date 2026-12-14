@@ -6,12 +6,11 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../l10n/l10n.dart';
 import '../widgets/sheets.dart';
 
-/// Shows everything that links to the stores: the Rate and Share rows in
-/// Settings and the review card on Scan. Off until the listings are live, so
-/// nobody follows a dead link. A test build turns it on with
-/// `--dart-define=STORE_LINKS=true`; going live means giving this a
-/// `defaultValue: true`.
-const bool kStoreLinksLive = bool.fromEnvironment('STORE_LINKS');
+/// Shows the Rate and Share rows in Settings, the only places that link to the
+/// stores (the app never asks for a review on its own). On since 1.0.4, when
+/// both listings were live; a build with `--dart-define=STORE_LINKS=false`
+/// leaves them out.
+const bool kStoreLinksLive = bool.fromEnvironment('STORE_LINKS', defaultValue: true);
 
 const String kAppStoreId = '6828234526';
 const String kAppStoreUrl = 'https://apps.apple.com/app/id$kAppStoreId';

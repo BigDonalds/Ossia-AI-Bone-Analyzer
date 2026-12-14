@@ -547,7 +547,7 @@ class _ConditionGroup extends StatelessWidget {
             icon: flagged.isEmpty
                 ? Icons.check_rounded
                 : Icons.priority_high_rounded,
-            // All three marks can be wider than the screen in German.
+            // Damage and burn signs together can be wider than the screen in German.
             maxLines: 2,
           ),
         ),
@@ -565,13 +565,11 @@ class _ConditionGroup extends StatelessWidget {
                     child: _IconBar(
                       icon: StatIcon(
                         glyph: switch (e.key) {
-                          'fracture' => BoneGlyph.fracture,
-                          'cut_marks' => BoneGlyph.cutMarks,
+                          'damage' => BoneGlyph.fracture,
                           _ => BoneGlyph.burn,
                         },
                         color: switch (e.key) {
-                          'fracture' => c.sticker(3),
-                          'cut_marks' => c.sticker(0),
+                          'damage' => c.sticker(3),
                           _ => c.sticker(1),
                         },
                       ),

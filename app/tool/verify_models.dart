@@ -37,7 +37,12 @@ void main() {
 
   check('human headline', r.headline == 'Human · Femur', r.headline);
   check('part title-cased', r.part.display == 'Proximal End', r.part.display);
-  check('damage flagged', r.damage.flagged.join(',') == 'Fracture', r.damage.flagged.join(','));
+  check('damage flagged', r.damage.flagged.join(',') == 'Damage', r.damage.flagged.join(','));
+  const DamageProfile cuts = DamageProfile(fracture: 0.2, cutMarks: 0.7, burnSigns: 0.1);
+  check('damage = higher of fracture and cut marks', (cuts.damage - 0.7).abs() < 1e-9, '${cuts.damage}');
+  const DamageProfile weak = DamageProfile(fracture: 0.4, cutMarks: 0.4, burnSigns: 0.6);
+  check('two weak hints are no damage flag', weak.flagged.join(',') == 'Burn signs', weak.flagged.join(','));
+  check('mammal reads as non-human mammal', taxonLabel('other_mammal') == 'Non-human mammal', taxonLabel('other_mammal'));
   check('overall = weakest link', (r.overallConfidence - 0.77).abs() < 1e-9, '${r.overallConfidence}');
 
   final AnalysisResult none = AnalysisResult.fromJson(<String, dynamic>{

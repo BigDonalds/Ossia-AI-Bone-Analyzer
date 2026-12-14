@@ -75,17 +75,22 @@ class DamageProfile {
   /// Python pipeline's summary printout.
   static const double threshold = 0.5;
 
+  /// What the report shows as "Damage": the stronger of the fracture and
+  /// cut-mark answers. A photo can't tell an old break from a fresh one, or a
+  /// tool cut from a scrape, so the two are shown as one. The higher of the
+  /// two (not a sum) means two weak hints never add up to a flag. The model
+  /// and saved reports keep both.
+  double get damage => fracture > cutMarks ? fracture : cutMarks;
+
   List<MapEntry<String, double>> get entries => <MapEntry<String, double>>[
-        MapEntry<String, double>('Fracture', fracture),
-        MapEntry<String, double>('Cut marks', cutMarks),
+        MapEntry<String, double>('Damage', damage),
         MapEntry<String, double>('Burn signs', burnSigns),
       ];
 
-  /// The same three, keyed by the server's names ('fracture', 'cut_marks',
-  /// 'burn_signs') so the screens can word them in the app's language.
+  /// The same two, keyed by name ('damage', 'burn_signs') so the screens can
+  /// word them in the app's language.
   List<MapEntry<String, double>> get traits => <MapEntry<String, double>>[
-        MapEntry<String, double>('fracture', fracture),
-        MapEntry<String, double>('cut_marks', cutMarks),
+        MapEntry<String, double>('damage', damage),
         MapEntry<String, double>('burn_signs', burnSigns),
       ];
 

@@ -327,7 +327,7 @@
     "description": "Animal group name (Rodentia)"
   },
   "animalRodentMeaning": "rats, mice, squirrels, beavers and their kin",
-  "animalMammal": "Mammal",
+  "animalMammal": "Non-human mammal",
   "animalOtherMammalMeaning": "an animal with fur that feeds its young milk, from a family Ossia doesn't name, like a skunk or opossum",
   "animalMammalMeaning": "an animal with fur that feeds its young milk. This bone doesn't show which family",
   "animalBird": "Bird",
@@ -371,6 +371,7 @@
   },
   "damageFracture": "Fracture",
   "damageCutMarks": "Cut marks",
+  "damageCombined": "Damage",
   "damageBurnSigns": "Burn signs",
   "ageAdult": "Adult",
   "ageJuvenile": "Juvenile",
@@ -907,7 +908,7 @@
   "@phaseDoc6Title": {
     "description": "How analysis works: step title"
   },
-  "phaseDoc6Detail": "Breaks, cut marks and burning are each checked on their own, so one bone can show all three.",
+  "phaseDoc6Detail": "Breaks and cut-like marks are shown as one damage value, the higher of the two. Burning is checked on its own, so one bone can show both.",
   "@phaseDoc6Detail": {
     "description": "How analysis works: what this step does"
   },
@@ -2066,7 +2067,7 @@
   "@resultNoMarks": {
     "description": "Sticker when no damage was found"
   },
-  "resultMarksFooter": "Each kind of mark is checked on its own, so a bone can show more than one. Anything at {threshold} or more is flagged.",
+  "resultMarksFooter": "Damage (breaks or cut-like marks) and burning are checked separately, so a bone can show both. Anything at {threshold} or more is flagged.",
   "@resultMarksFooter": {
     "placeholders": {
       "threshold": {
@@ -2098,7 +2099,7 @@
   },
   "resultUndetermined": "Undetermined",
   "resultUndeterminedBody": "It looks like an animal bone, but no animal group stood out enough to name.",
-  "resultAnimalFooter": "For mammals, Ossia names the family (like the deer or dog family) when the bone shows it; otherwise it says mammal, bird or reptile. Compare with a known skeleton before relying on it.",
+  "resultAnimalFooter": "For mammals, Ossia names the family (like the deer or dog family) when the bone shows it; otherwise it says non-human mammal, bird or reptile. Compare with a known skeleton before relying on it.",
   "resultMeasurements": "Measurements",
   "@resultMeasurements": {
     "description": "Section title"
@@ -2443,11 +2444,6 @@
       "playStoreUrl": { "type": "String" }
     }
   },
-  "scanReviewTitle": "Finding Ossia useful?",
-  "@scanReviewTitle": {
-    "description": "Small card on the Scan tab asking for a store review"
-  },
-  "scanReviewBody": "A short store review helps others find it. Tap to write one.",
   "settingsDisclaimer": "Ossia helps you identify bones. It is not a replacement for an expert looking at the bone in person.",
   "aboutVersion": "Version {version}",
   "@aboutVersion": {
@@ -2491,7 +2487,7 @@
   "privacyPermissionsTitle": "What Ossia asks for",
   "privacyPermissionsBody": "Camera: to photograph a bone. Photos: Ossia only sees the photos you pick. Local network: to reach your computer for Online analysis, if your phone asks. Ossia never records sound and never uses your location.",
   "privacyChangesTitle": "Changes and questions",
-  "privacyChangesBody": "If this policy changes, the new version will be here in the app and at github.com/BigDonalds/Ossia-AI-Bone-Analyzer. You can ask questions there, or email danesh.amir2001@gmail.com.",
+  "privacyChangesBody": "If this policy changes, the new version will be here in the app and at ossiaboneid.com/privacy. Questions are welcome by email to contact@ossiaboneid.com.",
   "statusYou": "YOU",
   "@statusYou": {
     "description": "Small label in capitals under a drawing at the top of the status screen. Keep it very short. Under the phone."
